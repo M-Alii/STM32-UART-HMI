@@ -104,8 +104,7 @@ int main(void)
 
 
 		/* USER CODE BEGIN 3 */
-	  HAL_UART_Transmit(&huart3, (uint8_t*)Uart_Data, sprintf(Uart_Data,"Selam\r\n"), 10);
-	  HAL_Delay(500);
+	  
 	  HAL_UART_Transmit(&huart3, (uint8_t*)saySonucu, sprintf(saySonucu,"%d", sayac),10);
 	  HAL_Delay(500);
 	  sayac++;
